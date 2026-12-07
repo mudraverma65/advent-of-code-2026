@@ -3,7 +3,14 @@ import java.io.File;
 public class Main {
 
     public static void main(String[] args) throws Exception {
-        File input = new File("resources/input.txt");
-        System.out.println("Product of what the elves are looking for: " + Day01.elvesSearchForTopThree(input));
+        if (args.length != 1) {
+            System.out.println("Usage: java src/Main.java <day>");
+            return;
+        }
+
+        switch (Integer.parseInt(args[0])) {
+            case 1 -> Day01.day01Main(new File("resources/day01.txt"));
+            default -> System.out.println("No solution for day " + args[0] + " yet");
+        }
     }
 }
