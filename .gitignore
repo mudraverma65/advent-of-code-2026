@@ -1,0 +1,21 @@
+# Puzzle inputs. Advent of Code asks that these not be shared.
+inputs/
+*.input
+
+# Java build output
+*.class
+out/
+bin/
+target/
+build/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
