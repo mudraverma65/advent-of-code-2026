@@ -1,6 +1,5 @@
-# Puzzle inputs. Advent of Code asks that these not be shared.
-inputs/
-*.input
+# Puzzle inputs and examples. Advent of Code asks that these not be shared.
+day*/*.txt
 
 # Java build output
 *.class
