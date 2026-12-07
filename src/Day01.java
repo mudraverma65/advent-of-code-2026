@@ -5,7 +5,7 @@ import java.util.Map;
 import java.util.PriorityQueue;
 import java.util.Scanner;
 
-public class Day1 {
+public class Day01 {
 
     public static final int TOP_3 = 3;
 
@@ -31,10 +31,5 @@ public class Day1 {
             product *= minHeap.poll().getKey();
         }
         return product;
-    }
-
-
-    public static void main(String[] args) throws FileNotFoundException {
-        System.out.println("Product of what the elves are looking for: " + elvesSearchForTopThree(new File("day1/input.txt")));
     }
 }

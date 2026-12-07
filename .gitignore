@@ -1,5 +1,5 @@
 # Puzzle inputs and examples. Advent of Code asks that these not be shared.
-day*/*.txt
+resources/*.txt
 
 # Java build output
 *.class
