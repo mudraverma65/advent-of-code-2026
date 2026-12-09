@@ -1,4 +1,5 @@
 import java.io.File;
+import java.nio.file.Path;
 
 public class Main {
 
@@ -10,6 +11,7 @@ public class Main {
 
         switch (Integer.parseInt(args[0])) {
             case 1 -> Day01.day01Main(new File("resources/day01.txt"));
+            case 2 -> Day02.fulminatingFarmland(Path.of("resources/day02.txt"));
             default -> System.out.println("No solution for day " + args[0] + " yet");
         }
     }
