@@ -4,19 +4,20 @@ import java.util.List;
 
 public class Day04 {
     public static void printBarcode(Path filePath) throws Exception {
-        long total = 0L;
+        long totalAll = 0L;
         List<String> barcodes = Files.readAllLines(filePath).stream()
                 .map(String::stripTrailing)
                 .filter(line -> !line.isEmpty())
                 .toList();
         for (String code : barcodes) {
-            total += minInstructions(code);
+            totalAll += minInstructions(code);
         }
         String oneLongString = joinWithoutNewlines(barcodes);
+        int totalLong = minInstructions(oneLongString);
 
-        System.out.println("The fewest number of instructions is: " + total);
-        System.out.println("For all barcodes: " + total);
-        System.out.println("One giant barcode: " + total);
+        System.out.println("The fewest number of instructions is: ");
+        System.out.println("For all barcodes: " + totalAll);
+        System.out.println("One giant barcode: " + totalLong);
     }
 
     private static int minInstructions(String barcode) {
